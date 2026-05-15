@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BVBW Live Scoring</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>BVBW Live Scoring</h1>
+        <p class="subtitle">Laufende Partien aus allen Klassen</p>
+      </header>
+
+      <section class="toolbar">
+        <label for="disciplineSelect">Disziplin</label>
+        <select id="disciplineSelect" aria-label="Disziplin"></select>
+        <button id="refreshButton" type="button">Jetzt aktualisieren</button>
+      </section>
+
+      <section class="stats" id="stats" aria-live="polite">
+        Lade Daten...
+      </section>
+
+      <section class="status-line">
+        <span id="lastUpdate">Noch keine Aktualisierung</span>
+        <span id="cacheInfo"></span>
+      </section>
+
+      <section id="errorBox" class="error hidden" role="alert"></section>
+
+      <section id="matches" class="match-list" aria-live="polite"></section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
